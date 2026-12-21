@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.3](https://github.com/virtbase/proxbase/compare/v0.4.2...v0.4.3) (2026-12-21)
+
+
+### Dependencies
+
+* **deps:** update container images ([#51](https://github.com/virtbase/proxbase/issues/51)) ([718a6a0](https://github.com/virtbase/proxbase/commit/718a6a07c440ef7f32517637bc76f63e90b1bcfb))
+* **deps:** update go modules ([#53](https://github.com/virtbase/proxbase/issues/53)) ([1c1b0b2](https://github.com/virtbase/proxbase/commit/1c1b0b2fb680d182e3ff1b6ba8dc2bb23c355fd6))
+
 ## [0.4.2](https://github.com/virtbase/proxbase/compare/v0.4.1...v0.4.2) (2026-11-27)
 
 
